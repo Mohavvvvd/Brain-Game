@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+   <!-- Couleurs principales pour Memory Game -->
+    <color name="colorPrimary">#9333EA</color>         <!-- Violet principal (boutons, barre) -->
+    <color name="colorPrimaryDark">#1E1B4B</color>     <!-- Bleu nuit foncé (statut bar) -->
+    <color name="colorAccent">#C084FC</color>          <!-- Violet clair (accents, highlights) -->
+    
+</resources>
